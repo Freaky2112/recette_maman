@@ -50,7 +50,7 @@ CCO: Creative Commons pour le partage de contenu culturel
 Merci à toutes les mamans et grand-mamans qui ont pris le temps d'écrire leurs recettes et de transmettre leur savoir-faire culinaire. Ce projet est dédié à leur amour et leur générosité.
 
 ---
-
+![CI](https://github.com/Freaky2112/Scripts/actions/workflows/ci.yml/badge.svg)
 ![GitHub last commit](https://img.shields.io/github/last-commit/Freaky2112/recette_maman)
 ![GitHub commit activity](https://img.shields.io/github/commit-activity/m/Freaky2112/recette_maman?color=purple)
 ---
